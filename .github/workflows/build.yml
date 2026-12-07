@@ -1,0 +1,27 @@
+name: BUILD Python
+
+on:
+  push:
+    branches:
+      - main
+      - practica/build
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  verificar:
+    name: Verificar código Python
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar el código
+        uses: actions/checkout@v6
+      - name: Configurar Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Compilar el código de src
+        run: python -m compileall -q src
