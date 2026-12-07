@@ -34,6 +34,3 @@ if __name__ == "__main__":
     producto = Producto("P001", "Teclado", 349.90, 12, "Perifericos")
     producto.mostrar_informacion()
     print("Busqueda por categoria:", [p.nombre for p in buscar_productos([producto], "perifericos")])
-
-if True
-    pass
