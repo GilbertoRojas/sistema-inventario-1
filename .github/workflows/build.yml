@@ -1,6 +1,7 @@
 name: BUILD Python
 
 
+on:
   workflow_dispatch:
   push:
     branches:
