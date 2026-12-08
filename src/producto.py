@@ -10,7 +10,7 @@ class Producto:
         self.categoria = categoria
 
     def mostrar_informacion(self) -> None:
-        print(f"Codigo: {self.codigo}")
+        print("Producto disponible")
         print(f"Nombre: {self.nombre}")
         print(f"Precio: ${self.precio:.2f}")
         print(f"Existencia: {self.existencia}")
