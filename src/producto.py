@@ -12,7 +12,7 @@ class Producto:
     def mostrar_informacion(self) -> None:
         print(f"Codigo: {self.codigo}")
         print(f"Nombre: {self.nombre}")
-        print(f"Precio: ${self.precio:.2f}")
+        print(f"Precio: ${self.precio + 1:.2f}")
         print(f"Existencia: {self.existencia}")
 
 
